@@ -18,7 +18,7 @@ Vimeo's app reviews have been getting worse for years. I wanted to know whether 
 
 - **A long decline.** The yearly average rating went from 4.2 to 2.1 as Vimeo shifted its focus toward business customers.
 - **A sharper drop in autumn 2025.** From September 2025, when Vimeo introduced age verification in the EU and UK, the average rating fell from 2.74 to 2.22, p = 0.001. The drop starts before the acquisition closed.
-- **A change in what people complain about.** Account access went from 11% to 29% of negative reviews, and age verification became the largest topic in recent negative reviews.
+- **A change in what people complain about.** Comparing the year before the acquisition with the months after, account access went from 11% to 29% of negative reviews, and age verification became the largest topic in recent negative reviews.
 - **Reviews do not drive subscribers.** Reviews and Self-Serve subscribers move together over the years, but not from one quarter to the next.
 - **The experience matches the data.** As a new user, I was asked to start a trial, got empty search results with no explanation, and was asked to verify my age only when I opened a video I had just uploaded.
 
